@@ -70,6 +70,8 @@
       "venue": "AAAI Symposium · 2026",
       "paper": "https://arxiv.org/abs/2512.12084",
       "arxiv": "2512.12084",
+      "code": "https://github.com/HanzhouLiu/FloodSQL-Bench",
+      "dataset": "https://huggingface.co/datasets/HanzhouLiu/FloodSQL-Bench",
       "summary": "A Text-to-SQL benchmark for geographically grounded flood-management questions.",
       "highlights":
         [
