@@ -1,4 +1,14 @@
 {
+  "wang2027mola":
+    {
+      "summary": "MoLa-PDE evolves latent features together with their spatial coordinates, improving prediction accuracy over fixed-support surrogates across the tested PDE benchmarks.",
+      "highlights":
+        [
+          "Lets compact latent representations move as the solution evolves.",
+          "Uses a geometry-aware continuous operator to model interactions on moving spatial supports.",
+          "Learns how to deform the spatial supports using a Hodge-inspired motion mechanism.",
+        ],
+    },
   "chen2026search":
     {
       "slug": "search",
